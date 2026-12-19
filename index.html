@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI 에이전트 시대의 QA — 테스트 모범사례 2026</title>
-<meta name="description" content="QA 관점에서 본 AI 에이전트 환경 테스트 모범사례와 최신 동향. 검증 루프, 에이전트 eval, 도구 계약, 카오스, 레드팀, 관측성까지.">
+<title>QA in the Age of AI Agents — Testing Best Practices 2026</title>
+<meta name="description" content="Testing best practices and latest trends for AI agent environments, from a QA perspective: verification loops, agent evals, tool contracts, chaos, red teaming, and observability.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -466,7 +466,7 @@ boxes.forEach(b=>b.addEventListener('change',prog));prog();
     try{ localStorage.setItem('ai-agent-qa-lang', param); }catch(e){}
     setLang(param, false);
   } else {
-    setLang(saved === 'en' ? 'en' : 'ko', false);
+    setLang('en', false);
   }
 })();
 </script>

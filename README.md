@@ -20,4 +20,4 @@ QA 관점에서 조사한 AI 에이전트 환경 테스트 모범사례와 최�
 
 ## 구조
 
-- `index.html` — 단일 파일 정적 페이지 (외부 의존성은 Google Fonts뿐). 상단 한국어/English 토글 지원 (`?lang=en`으로 영어 직접 열기 가능)
+- `index.html` — 단일 파일 정적 페이지 (외부 의존성은 Google Fonts뿐). 영어 기본, 상단 한국어/English 토글 지원 (`?lang=ko`로 한국어 직접 열기 가능)
